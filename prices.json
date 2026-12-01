@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-01",
+  "lastUpdated": "2026-12-01",
   "items": [
     {
       "id": "d10e46c0-8a4c-5544-88e4-9b5574fd3324",
@@ -2197,6 +2197,39 @@
       "category": "other",
       "increaseRate": 0.05,
       "increaseDate": "2026-12-01",
+      "reason": "原材料・物流費高騰",
+      "source": "NHK経済ニュース",
+      "referencePrice": 300
+    },
+    {
+      "id": "5415b5bc-1080-56ef-9402-0fe8c4f8c658",
+      "productName": "全国の景気判断据え置き 関東と東海は引き上げ",
+      "company": "財務省",
+      "category": "other",
+      "increaseRate": 0.05,
+      "increaseDate": "2027-01-01",
+      "reason": "原材料・物流費高騰",
+      "source": "NHK経済ニュース",
+      "referencePrice": 300
+    },
+    {
+      "id": "96b1f510-f7f9-5002-915c-4de604da916d",
+      "productName": "一時1ドル＝155円台前半まで値上がり",
+      "company": "円相場",
+      "category": "other",
+      "increaseRate": 0.05,
+      "increaseDate": "2027-01-01",
+      "reason": "原材料・物流費高騰",
+      "source": "NHK経済ニュース",
+      "referencePrice": 300
+    },
+    {
+      "id": "fcda2f4b-fbb5-5020-8125-2ae224b9a9bd",
+      "productName": "一時1ドル155円台まで値上がり 円買いドル売り進む",
+      "company": "円相場",
+      "category": "other",
+      "increaseRate": 0.05,
+      "increaseDate": "2027-01-01",
       "reason": "原材料・物流費高騰",
       "source": "NHK経済ニュース",
       "referencePrice": 300
